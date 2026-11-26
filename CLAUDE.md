@@ -23,3 +23,8 @@
   + If this is not feasible for some unusual reason, then define the constant
     outside of all functions into the package's own environment in
     UPPERCASE_SNAKE_CASE.
+- we use tests/ for testing functions which do not face the user.
+  for user-facing functions we write examples with and test outputs
+  and other behaviour with stopifnot.
+  unless the tests take a long time --- R CMD CHECK does not like too
+  examples that take too long to compute.
