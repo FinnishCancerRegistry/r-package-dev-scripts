@@ -1,14 +1,10 @@
 - If no instructions have been given with regard to bumping the package version,
   stop everything and ask the user about it. Point to this document.
 - Make your own branch for inspection by a human. Do not make a pull request.
-- If you were requested to resolve an issue, use the issue number as the branch name.
-  E.g. if issue #168 was requested to resolve, the name of the branch would be
-  claude/issue-168.
-  + multiple issues: e.g. claude/issue-168-169-171
-  + if a separate issue is requested to be fixed as a follow-up but the previous branch is not
-    merge into the main/master branch, rename the existing branch. e.g.
-    claude/issue-168 to claude/issue-168-169 if #169 was requested as a
-    follow-up.
+- If you were requested to resolve an issue, include the issue number in
+  the branch name. E.g. feature/167-user-login, fix/167-null-pointer-on-save,
+  chore/167-upgrade-deps. Multiple issues should not be resolved in the
+  same branch.
 - As the first commit in the branch, increment the dev version in DESCRIPTION.
   E.g. 1.2.0 -> 1.2.0.9000 and 1.2.0.9000 -> 1.2.0.9001.
 - Do not at any point bump to the target version supplied by the user.
